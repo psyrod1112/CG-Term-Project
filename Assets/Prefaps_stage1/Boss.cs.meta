@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 4c6db3a064e9b33489b33d16f4d95664
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - bossHPBar: {instanceID: 0}
+  - keyPrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

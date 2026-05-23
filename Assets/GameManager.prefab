@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3354274044953189712
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8391968637654869693}
+  - component: {fileID: 2725964717479366208}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8391968637654869693
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3354274044953189712}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 589.375, y: 258.25, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2725964717479366208
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3354274044953189712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71e26562b4846e84996ac17f263b7184, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  monsterController: {fileID: 0}
+  playerGO: {fileID: 2583106300748646819, guid: 182339bac0e75af43816e135ee2f98b4, type: 3}
+  monsterGO: {fileID: 1773656247975474, guid: 57d78de69bcaf8a4e969c0c3350b859b, type: 3}
+  SpawnerPos: {fileID: 0}
+  curPlayerGO: {fileID: 0}
+  curPlayer: {fileID: 0}
+  mouseCam: {fileID: 0}
+  playerTF: {fileID: 0}
+  monsterTF: {fileID: 0}
+  MainCam: {fileID: 0}
+  MenuCam: {fileID: 0}
+  MainPanel: {fileID: 0}
+  prologPanel: {fileID: 0}
+  MenuPanel: {fileID: 0}
+  GameoverPanel: {fileID: 0}
+  HelpPanel: {fileID: 0}
+  HpTxt: {fileID: 0}
+  ScoreTxt: {fileID: 0}
+  CoinTxt: {fileID: 0}
+  cakeCntTxt: {fileID: 0}
+  firstevent: 0
